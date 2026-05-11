@@ -1,0 +1,28 @@
+# Environment
+.env
+
+# Raw data and generated reports
+data/
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
